@@ -1,115 +1,115 @@
-# Recursos
+# Features
 
-O LidarToolkit fornece um conjunto abrangente de recursos para trabalhar com dados LiDAR. Esta página detalha as principais capacidades do toolkit.
+LidarToolkit provides a comprehensive set of features for working with LiDAR data. This page details the main capabilities of the toolkit.
 
-## Carregamento e Exploração de Dados
+## Data Loading and Exploration
 
-### Formatos de Arquivo
-- **Formatos suportados**: LAS (1.0-1.4), LAZ (LAS comprimido)
-- **Processamento em lote**: Carregar e processar múltiplos arquivos
-- **Subdivisão**: Extrair regiões de interesse por limites ou polígono
+### File Formats
+- **Supported formats**: LAS (1.0-1.4), LAZ (compressed LAS)
+- **Batch processing**: Load and process multiple files
+- **Subsetting**: Extract regions of interest by bounds or polygon
 
-### Inspeção de Dados
-- **Atributos de pontos**: Acessar e analisar atributos LAS padrão (coordenadas, intensidade, classificação, etc.)
-- **Metadados**: Extrair e exibir metadados de arquivo e informações de cabeçalho
-- **Estatísticas**: Calcular estatísticas básicas para atributos de pontos
-- **Densidade de pontos**: Analisar e visualizar variações de densidade de pontos
+### Data Inspection
+- **Point attributes**: Access and analyze standard LAS attributes (coordinates, intensity, classification, etc.)
+- **Metadata**: Extract and display file metadata and header information
+- **Statistics**: Calculate basic statistics for point attributes
+- **Point density**: Analyze and visualize point density variations
 
-![Visualização de Densidade de Pontos](https://github.com/erickfaria/LidarToolkit/raw/main/images/hexbinviewLidar.png)
+![Point Density Visualization](https://github.com/erickfaria/LidarToolkit/raw/main/images/hexbinviewLidar.png)
 
-## Visualização Avançada
+## Advanced Visualization
 
-### Visualização 2D
-- **Mapas de densidade em vista superior**: Mapas de calor da distribuição de pontos
-- **Mapeamento de atributos**: Visualização codificada por cores de atributos de pontos
-- **Visualizações de classificação**: Separação visual de solo, vegetação, edifícios, etc.
-- **Seções transversais**: Gerar e visualizar perfis verticais
+### 2D Visualization
+- **Top-view density maps**: Heat maps of point distribution
+- **Attribute mapping**: Color-coded visualization of point attributes
+- **Classification views**: Visual separation of ground, vegetation, buildings, etc.
+- **Cross-sections**: Generate and visualize vertical profiles
 
-### Visualização 3D
-- **Visualizador interativo de nuvem de pontos**: Navegação 3D completa com Open3D
-- **Codificação de cores por atributo**: Visualize elevação, intensidade, classificação, etc.
-- **Mapas de cores personalizados**: Aplique mapas de cores especializados para diferentes análises
-- **Controle de tamanho de ponto**: Ajuste a renderização de pontos para visualização ideal
-- **Capturas de tela**: Salve imagens de alta qualidade das visualizações
+### 3D Visualization
+- **Interactive point cloud viewer**: Full 3D navigation with Open3D
+- **Color coding by attribute**: Visualize elevation, intensity, classification, etc.
+- **Custom color maps**: Apply specialized color maps for different analyses
+- **Point size control**: Adjust point rendering for optimal visualization
+- **Screenshots**: Save high-quality images of visualizations
 
-![Visualização 3D](https://github.com/erickfaria/LidarToolkit/raw/main/images/3DVisualization.png)
+![3D Visualization](https://github.com/erickfaria/LidarToolkit/raw/main/images/3DVisualization.png)
 
-## Processamento de Nuvem de Pontos
+## Point Cloud Processing
 
-### Filtragem
-- **Remoção de outliers estatísticos**: Limpe ruídos e pontos isolados
-- **Filtragem por classificação**: Selecione pontos por classificação (solo, vegetação, etc.)
-- **Filtragem por intensidade**: Filtre com base na intensidade de retorno
-- **Filtragem espacial**: Extraia pontos dentro de ROIs (caixa delimitadora, polígono)
-- **Densificação progressiva**: Reduza a densidade de pontos preservando características
+### Filtering
+- **Statistical outlier removal**: Clean noise and isolated points
+- **Classification filtering**: Select points by classification (ground, vegetation, etc.)
+- **Intensity filtering**: Filter based on return intensity
+- **Spatial filtering**: Extract points within ROIs (bounding box, polygon)
+- **Progressive densification**: Reduce point density while preserving features
 
-### Transformação
-- **Conversão de sistema de coordenadas**: Transforme entre sistemas de referência de coordenadas
-- **Normalização**: Normalize alturas de pontos em relação ao solo
-- **Subamostragem**: Reduza a densidade de pontos com vários métodos (grade voxel, aleatório, etc.)
+### Transformation
+- **Coordinate system conversion**: Transform between coordinate reference systems
+- **Normalization**: Normalize point heights relative to ground
+- **Subsampling**: Reduce point density with various methods (voxel grid, random, etc.)
 
-## Geração de MDT (Modelo Digital de Terreno)
+## DTM (Digital Terrain Model) Generation
 
-### Extração de Solo
-- **Extração automática de pontos de solo**: Identifique pontos de solo em dados não classificados
-- **Refinamento de classificação**: Melhore a classificação de solo existente
+### Ground Extraction
+- **Automatic ground point extraction**: Identify ground points in unclassified data
+- **Classification refinement**: Improve existing ground classification
 
-### Métodos de Interpolação
-- **Ponderação pelo Inverso da Distância (IDW)**: Interpolação rápida com ponderação de distância
-- **Rede Irregular Triangulada (TIN)**: Representação precisa do terreno
-- **Krigagem**: Interpolação geoestatística para predição ótima
-- **Vizinho Natural**: Interpolação suave preservando características locais
-- **Controle de resolução**: Personalize a resolução de saída do MDT
+### Interpolation Methods
+- **Inverse Distance Weighting (IDW)**: Fast distance-weighted interpolation
+- **Triangulated Irregular Network (TIN)**: Accurate terrain representation
+- **Kriging**: Geostatistical interpolation for optimal prediction
+- **Natural Neighbor**: Smooth interpolation preserving local features
+- **Resolution control**: Customize DTM output resolution
 
-![Exemplo de MDT](https://github.com/erickfaria/LidarToolkit/raw/main/images/mdtInetrpolation.png)
+![DTM Example](https://github.com/erickfaria/LidarToolkit/raw/main/images/mdtInetrpolation.png)
 
-### Pós-processamento
-- **Preenchimento de vazios**: Preencha lacunas de dados com interpolação inteligente
-- **Suavização**: Remova ruído preservando características do terreno
-- **Condicionamento hidrológico**: Garanta padrões de drenagem adequados
+### Post-processing
+- **Void filling**: Fill data gaps with intelligent interpolation
+- **Smoothing**: Remove noise while preserving terrain features
+- **Hydrological conditioning**: Ensure proper drainage patterns
 
-## Análise de Terreno
+## Terrain Analysis
 
-### Métricas de Superfície
-- **Declividade**: Calcule a inclinação do terreno em graus ou porcentagem
-- **Aspecto**: Determine a direção/orientação da inclinação
-- **Sombreamento do relevo**: Crie representações sombreadas do relevo com iluminação personalizável
-- **Curvatura**: Analise a curvatura de perfil e planiforma
-- **Rugosidade**: Quantifique a irregularidade do terreno em diferentes escalas
+### Surface Metrics
+- **Slope**: Calculate terrain steepness in degrees or percentage
+- **Aspect**: Determine slope direction/orientation
+- **Hillshade**: Create shaded relief representations with customizable lighting
+- **Curvature**: Analyze profile and planform curvature
+- **Roughness**: Quantify terrain irregularity at different scales
 
-![Análise de Terreno](https://github.com/erickfaria/LidarToolkit/raw/main/images/terrain_analysis.png)
+![Terrain Analysis](https://github.com/erickfaria/LidarToolkit/raw/main/images/terrain_analysis.png)
 
-### Extração de Características
-- **Geração de contornos**: Crie contornos de elevação com intervalos personalizáveis
-- **Delimitação de bacias hidrográficas**: Identifique bacias de drenagem e redes de fluxo
-- **Detecção de cristas e vales**: Extraia características significativas do terreno
-- **Detecção de mudanças**: Compare múltiplos MDTs para identificar mudanças ao longo do tempo
+### Feature Extraction
+- **Contour generation**: Create elevation contours with customizable intervals
+- **Watershed delineation**: Identify drainage basins and flow networks
+- **Ridge and valley detection**: Extract significant terrain features
+- **Change detection**: Compare multiple DTMs to identify changes over time
 
-## Exportação de Dados
+## Data Export
 
-### Formatos Raster
-- **GeoTIFF**: Formato raster georreferenciado padrão da indústria
-- **ASCII Grid**: Formato raster baseado em texto simples
-- **PNG/JPEG**: Exportação de imagem com arquivos de mundo opcionais
+### Raster Formats
+- **GeoTIFF**: Industry-standard georeferenced raster format
+- **ASCII Grid**: Simple text-based raster format
+- **PNG/JPEG**: Image export with optional world files
 
-### Exportação Vetorial
-- **Shapefile de contornos**: Exporte contornos como feições vetoriais
-- **Nuvem de pontos XYZ**: Exportação de dados de pontos simplificada
-- **GeoJSON**: Formato vetorial amigável para web
+### Vector Export
+- **Contour shapefile**: Export contours as vector features
+- **XYZ point cloud**: Simplified point data export
+- **GeoJSON**: Web-friendly vector format
 
-### Exportação de Visualização
-- **Mapas estáticos**: Composição de mapas de alta resolução
-- **Modelos 3D**: Exportação para uso em software 3D externo
-- **Visualizações web interativas**: Visualização baseada em HTML para compartilhamento
+### Visualization Export
+- **Static maps**: High-resolution map composition
+- **3D models**: Export for use in external 3D software
+- **Interactive web visualizations**: HTML-based visualization for sharing
 
-## Processamento em Lote
+## Batch Processing
 
-- **Automação de processamento**: Script para tarefas repetitivas
-- **Processamento paralelo**: Utilize múltiplos núcleos para processamento mais rápido
-- **Registro e relatórios**: Acompanhe etapas de processamento e resultados
+- **Processing automation**: Script for repetitive tasks
+- **Parallel processing**: Utilize multiple cores for faster processing
+- **Logging and reporting**: Track processing steps and results
 
-## Integração
+## Integration
 
-- **Integração com QGIS**: Ferramentas compatíveis com o framework de processamento do QGIS
-- **Ecossistema Python**: Integração perfeita com numpy, pandas e outras bibliotecas científicas Python
-- **Acesso à API**: Acesse programaticamente todas as funções do toolkit
+- **QGIS integration**: Tools compatible with QGIS processing framework
+- **Python ecosystem**: Seamless integration with numpy, pandas, and other Python scientific libraries
+- **API access**: Programmatically access all toolkit functions
